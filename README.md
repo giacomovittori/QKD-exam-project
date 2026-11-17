@@ -10,7 +10,7 @@ Progetto Qiskit sulla distillazione da teacher classico o quantistico verso uno 
 | utils/ | Modelli, loss di riferimento, Adam, metriche e grafici documentati |
 | notebooks/ | project.ipynb, percorso dello studente |
 | results/ | Inizialmente solo documentazione; risultati creati dalle proprie esecuzioni |
-| references/ | Bibliografia commentata |
+| references/ | Bibliografia|
 
 Il pacchetto studente è autonomo: include dataset, codice e notebook da completare. Non contiene notebook soluzione, guida docente, risultati precedenti o ambiente virtuale. Il pacchetto docente aggiunge project_solution.ipynb, GUIDA_DOCENTE.md e controlli numerici, senza risultati precompilati.
 
