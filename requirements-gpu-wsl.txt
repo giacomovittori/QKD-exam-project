@@ -1,0 +1,4 @@
+# Opzionale: soltanto Windows tramite WSL2, NVIDIA e runtime CUDA 12 compatibile.
+# Installare in un ambiente Linux WSL separato dall'ambiente Windows/macOS.
+-r requirements.txt
+qiskit-aer-gpu==0.18.2

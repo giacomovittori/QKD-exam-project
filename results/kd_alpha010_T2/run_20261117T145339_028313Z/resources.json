@@ -1,0 +1,26 @@
+{
+  "Teacher C": {
+    "parameters": 3268
+  },
+  "Teacher Q": {
+    "qubits": 6,
+    "parameters": 76,
+    "encoding_depth": 115,
+    "encoding_cx": 57,
+    "ansatz_depth": 19,
+    "ansatz_cx": 20,
+    "full_depth": 134,
+    "full_cx": 77
+  },
+  "Student Q": {
+    "qubits": 6,
+    "parameters": 52,
+    "encoding_depth": 115,
+    "encoding_cx": 57,
+    "ansatz_depth": 11,
+    "ansatz_cx": 10,
+    "full_depth": 126,
+    "full_cx": 67
+  },
+  "encoding_all_examples_seconds": 5.472911457996815
+}

@@ -1,0 +1,47 @@
+{
+  "dataset": "scikit-learn Digits, cifre 0/1/2/3",
+  "source": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+  "input_features": 64,
+  "image_shape": [
+    8,
+    8
+  ],
+  "qubits": 6,
+  "split_fractions": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "split_counts": [
+    576,
+    72,
+    72
+  ],
+  "split_seeds": [
+    17,
+    18
+  ],
+  "class_counts_by_split": [
+    [
+      142,
+      146,
+      142,
+      146
+    ],
+    [
+      18,
+      18,
+      17,
+      19
+    ],
+    [
+      18,
+      18,
+      18,
+      18
+    ]
+  ],
+  "preprocessing": "Tutti i 64 pixel per righe, divisi per la norma L2 della singola immagine. Nessuna PCA.",
+  "normalization_note": "Il fattore di luminosita globale viene rimosso per tutte le architetture; pixel_norm non e un input.",
+  "sha256": "285adedb0a38c767626c2ef3fc9801e315caf51cf289f533444fd1abbd55e0d7"
+}

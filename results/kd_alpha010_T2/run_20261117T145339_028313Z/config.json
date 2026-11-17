@@ -1,0 +1,42 @@
+{
+  "qiskit_device": "cpu",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "student_seed_offset": 1000,
+  "teacher_classical_epochs": 400,
+  "teacher_quantum_epochs": 400,
+  "student_epochs": 400,
+  "classical_teacher_hidden": [
+    32,
+    32
+  ],
+  "quantum_teacher_layers": 4,
+  "quantum_student_layers": 2,
+  "teacher_classical_lr": 0.003,
+  "teacher_quantum_lr": 0.03,
+  "student_lr": 0.03,
+  "distillation": {
+    "C": {
+      "alpha": 0.2,
+      "temperature": 1.0
+    },
+    "Q": {
+      "alpha": 0.2,
+      "temperature": 1.0
+    }
+  },
+  "output_directory": "results/kd_alpha010_T2",
+  "checkpoint": "final_epoch",
+  "early_stopping": false,
+  "split": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "encoding": "64 pixel amplitudes on 6 qubits",
+  "selection_protocol": "manual configuration; validate changes before test",
+  "test_status": "previously examined in earlier project versions"
+}
