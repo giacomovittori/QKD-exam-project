@@ -12,7 +12,7 @@ Progetto Qiskit sulla distillazione da teacher classico o quantistico verso uno 
 | results/ | Inizialmente solo documentazione; risultati creati dalle proprie esecuzioni |
 | references/ | Bibliografia|
 
-Il pacchetto studente è autonomo: include dataset, codice e notebook da completare. Non contiene notebook soluzione, guida docente, risultati precedenti o ambiente virtuale. Il pacchetto docente aggiunge project_solution.ipynb, GUIDA_DOCENTE.md e controlli numerici, senza risultati precompilati.
+Il pacchetto include dataset, codice e notebook da completare. 
 
 ## Installazione e avvio
 
